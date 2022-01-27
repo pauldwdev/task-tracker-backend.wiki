@@ -13,6 +13,7 @@ Here are some of the tasks which are planned to be completed for the project:
 * Convert project to a microservice architecture
   * Eureka for service discovery
   * Cloud Config for providing configuration from a git repository
+  * API Gateway
 * Encrypt some of the configuration values
 * Implement Jacoco JUnit code coverage reports (completed)
 * Add JUnit tests for the controller and service layers 
