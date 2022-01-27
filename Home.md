@@ -18,6 +18,7 @@ Here are some of the tasks which are planned to be completed for the project:
 * Encrypt some of the configuration values
 * Implement Jacoco JUnit code coverage reports (completed)
 * Add JUnit tests for the controller and service layers 
+* Add Swagger (OpenAPI) documentation (compelted)
 * Implement task access endpoints (completed)
 * Implement project access endpoints
 * Implement project access endpoints
