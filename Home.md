@@ -1,4 +1,4 @@
-Welcome to the **task-tracker-backend **wiki!
+Welcome to the **task-tracker-backend** wiki!
 
 The purpose of this project is to develop the back-end for a task tracking application (to-do app).
 The requirements of the application will be self-sourced. 
