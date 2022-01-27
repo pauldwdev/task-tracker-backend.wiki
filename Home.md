@@ -9,10 +9,10 @@ Here are some of the tasks which are planned to be completed for the project:
 * Set up ELK stack for log monitoring
 * Configure a Docker Swarm or Kubernetes for container orchestration
 * Implement DevOps methods (Continuous Integration / Continuous Deployment)
-* * Plan is to use Jenkins as the CI/CD automation server (this might change)
+  * Plan is to use Jenkins as the CI/CD automation server (this might change)
 * Convert project to a microservice architecture
-* * Eureka for service discovery
-* * Cloud Config for providing configuration from a git repository
+  * Eureka for service discovery
+  * Cloud Config for providing configuration from a git repository
 * Encrypt some of the configuration values
 * Implement Jacoco JUnit code coverage reports (completed)
 * Add JUnit tests for the controller and service layers 
