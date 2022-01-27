@@ -4,6 +4,7 @@ The purpose of this project is to develop the back-end for a task tracking appli
 The requirements of the application will be self-sourced. 
 
 Here are some of the tasks which are planned to be completed for the project:
+* Authentication using JWT
 * Front end should be implemented using Angular 10+
 * Set up Zipkin for the tracking of request
 * Set up ELK stack for log monitoring
